@@ -1,0 +1,6 @@
+{
+  "name": "TalentMatch AI",
+  "description": "Intelligent Resume Analysis & Candidate Skill Matching System for recruiters and internship evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

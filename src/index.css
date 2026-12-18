@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --tm-primary: #E63946;
+  --tm-deep-red: #B91C32;
+  --tm-burgundy: #650D1B;
+  --tm-bg: #170B10;
+  --tm-bg-secondary: #25121A;
+  --tm-card: #321923;
+  --tm-coral: #FF6B6B;
+  --tm-text: #FFF1F2;
+  --tm-text-secondary: #D6BFC5;
+  --tm-border: #57303D;
+  --tm-success: #34D399;
+  --tm-warning: #FBBF24;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--tm-bg);
+    color: var(--tm-text);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Custom dark crimson scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #170B10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #57303D;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C32;
+}
+
+/* Smooth transitions respecting reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
